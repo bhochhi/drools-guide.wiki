@@ -16,7 +16,9 @@ And don't forget to checkout this [awesome blog](http://blog.athico.com/2013/06/
 - Make sure you have [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html) installed and environment variables setup(JAVA_HOME and path). You just need java jre but I am ok with JDK too. 
 - Download [Apache Tomcat 7](http://tomcat.apache.org/download-70.cgi) if you don't have yet. Please select correct distro and install as service or just host using zip/archived based on your preference. Please check [Apache-Tomcat-guide](http://github.com/bhochhi/Apache-Tomcat-guide/wiki) if you need any help.
 - From above link click 'Tomcat 7+ WAR' to download the war file. Or click [here](http://download.jboss.org/drools/release/6.3.0.Final/kie-drools-wb-6.3.0.Final-tomcat7.war) to download drools-wb version 6.3.0 final directly.
-- Rename the downloaded war file as you want for your context. say 'drools-wb' and move the file inside webapps folder within apache tomcat folder.
+- Extract the downloaded war file into a folder name you want be to your context. let's say 'drools-wb'. You can extract the war using "jar -xvf drools-wb.war" command. Or easiest way to extract in windows is, change the extension to .zip and use zip tool to extract to folder "drools-wb".
+- Next, open up the Readme.txt file and follow all those instructions.
+
  
 
 
