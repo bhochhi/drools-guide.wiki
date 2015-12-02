@@ -11,7 +11,9 @@ And don't forget to checkout this [awesome blog](http://blog.athico.com/2013/06/
 ### When to use drools-wb?
    If you are looking for the web application to author, test and deploy the rules, drools-wb is the generic web app ready to be used. Here is the [link](http://www.drools.org/download/download.html) to download drools-wb.
 
-3. How to use Workbench?
+### How to setup drools-wb?
+   I am going to explain how you can startup drools-wb on Apache Tomcat. Version 6.3 has been tested tomcat 7 and java 7.
+- From above link click 'Tomcat 7+ WAR' to download the war file. Or click [here](http://download.jboss.org/drools/release/6.3.0.Final/kie-drools-wb-6.3.0.Final-tomcat7.war) to download drools-wb version 6.3.0 final directly.
 
 4. Where are resources if help needed?
 
