@@ -13,7 +13,13 @@ And don't forget to checkout this [awesome blog](http://blog.athico.com/2013/06/
 
 ### How to setup drools-wb?
    I am going to explain how you can startup drools-wb on Apache Tomcat. Version 6.3 has been tested tomcat 7 and java 7.
+- Make sure you have [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html) installed and environment variables setup(JAVA_HOME and path). You just need java jre but I am ok with JDK too. 
+- Download [Apache Tomcat 7](http://tomcat.apache.org/download-70.cgi) if you don't have yet. Please select correct distro and install as service or just host using zip/archived based on your preference. Please check [Apache-Tomcat-guide](http://github.com/bhochhi/Apache-Tomcat-guide/wiki) if you need any help.
 - From above link click 'Tomcat 7+ WAR' to download the war file. Or click [here](http://download.jboss.org/drools/release/6.3.0.Final/kie-drools-wb-6.3.0.Final-tomcat7.war) to download drools-wb version 6.3.0 final directly.
+- Rename the downloaded war file as you want for your context. say 'drools-wb' and move the file inside webapps folder within apache tomcat folder.
+- 
+
+
 
 4. Where are resources if help needed?
 
@@ -23,6 +29,6 @@ And don't forget to checkout this [awesome blog](http://blog.athico.com/2013/06/
 
 
 
-* This is the web application.
-* Formally it was called guvnor.
-* This is built on [uberfire framework](http://www.uberfireframework.org/)
+
+references:
+- [drools-wb docs]: http://docs.jboss.org/drools/release/6.3.0.Final/drools-docs/html/pt05.html
