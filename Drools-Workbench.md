@@ -1,6 +1,12 @@
-#Drools Workbench
+Drools Workbench(drools-wb)
+==================
 
-1. What is Drools Workbench?
+### What is Drools Workbench?
+   Drools Workbench is a web application that provides a generic web ui for authoring and management of rules. This can also be used for testing and deploying the rules. Previously it was named under Guvnor. From drools version 6.0, it has been rewritten using [uberfire framework](http://uberfireframework.org), a Rich Client Platform framework ready for the Web build on top of [GWT](https://en.wikipedia.org/wiki/Google_Web_Toolkit) and [Errai](http://erraiframework.org/).  Don't be confused with following terminologies: **drools wb, guvnor, jBPM-wb, kie-wb**. Diagram below should help:
+
+![kie wb system diagram](http://3.bp.blogspot.com/-9IYSRxKElUg/UcmSROjYkQI/AAAAAAAABfE/Mp2iI64eu2Q/s640/kie-structure.png)
+
+And don't forget to checkout this [awesome blog](http://blog.athico.com/2013/06/goodbye-guvnor-hello-drools-workbench.html) posted by **Michael Anstis** that should clear all confusions. 
 
 2. When to use Workbench?
 
