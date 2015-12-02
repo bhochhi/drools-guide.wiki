@@ -8,7 +8,8 @@ Drools Workbench(drools-wb)
 
 And don't forget to checkout this [awesome blog](http://blog.athico.com/2013/06/goodbye-guvnor-hello-drools-workbench.html) posted by **Michael Anstis** that should clear all confusions. 
 
-2. When to use Workbench?
+### When to use drools-wb?
+   If you are looking for the web application to author, test and deploy the rules, drools-wb is the generic web app ready to be used. Here is the [link](http://www.drools.org/download/download.html) to download drools-wb.
 
 3. How to use Workbench?
 
