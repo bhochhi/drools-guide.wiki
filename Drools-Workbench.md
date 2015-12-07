@@ -39,6 +39,9 @@ And don't forget to checkout this [awesome blog](http://blog.athico.com/2013/06/
 
 Troubleshooting
 --
-
+**If you encounter following exceptions:**
+```java
+java.lang.ClassNotFoundException: bitronix.tm.integration.tomcat55.BTMLifecycleListener
+```
 references:
 - [drools-wb docs]: http://docs.jboss.org/drools/release/6.3.0.Final/drools-docs/html/pt05.html
