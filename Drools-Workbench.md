@@ -44,5 +44,9 @@ Troubleshooting
 java.lang.ClassNotFoundException: bitronix.tm.integration.tomcat55.BTMLifecycleListener
 ```
 ==> This normally happens when you miss to include the dependencies mentions above at how to setup drools.
+
+```
+javax.persistence.PersistenceException: [PersistenceUnit: org.jbpm.domain] Unable to build EntityManagerFactory
+```
 references:
 - [drools-wb docs]: http://docs.jboss.org/drools/release/6.3.0.Final/drools-docs/html/pt05.html
