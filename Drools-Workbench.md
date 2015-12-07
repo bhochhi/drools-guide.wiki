@@ -17,11 +17,12 @@ And don't forget to checkout this [awesome blog](http://blog.athico.com/2013/06/
 - Download [Apache Tomcat 7](http://tomcat.apache.org/download-70.cgi) if you don't have yet. Please select correct distro and install as service or just host using zip/archived based on your preference. Please check [Apache-Tomcat-guide](http://github.com/bhochhi/Apache-Tomcat-guide/wiki) if you need any help. (Windows users!! Make sure you install tomcat into root directory so that you don't run path length issue when copying drools-wb)
 - From above link click 'Tomcat 7+ WAR' to download the war file. Or click [here](http://download.jboss.org/drools/release/6.3.0.Final/kie-drools-wb-6.3.0.Final-tomcat7.war) to download drools-wb version 6.3.0 final directly.
 - Extract the downloaded war file into a folder name you want be to your context. let's say 'drools-wb'. You can extract the war using "jar -xvf drools-wb.war" command. Or easiest way to extract in windows is, change the extension to .zip and use zip tool to extract to folder "drools-wb".
-- Next, open up the Readme.txt file and follow all those instructions. Or just complete following steps:
+- Next, open up the Readme.txt file and follow all those instructions. Or just complete following steps( I recommend clone my [repo](git@github.com:bhochhi/drools-guide.git)):
  * Copy all jars from [drools-guide](https://github.com/bhochhi/drools-guide/tree/master/btm-dependencies) into your TOMCAT_HOME/lib
  * Copy btm-config.properties from  https://github.com/bhochhi/drools-guide/tree/master//btm-config.properties into your TOMCAT_HOME/conf
  * Copy resources.properties from https://github.com/bhochhi/drools-guide/tree/master//resources.properties into your TOMCAT_HOME/conf
- * Copy [setenv.sh](https://github.com/bhochhi/drools-guide/tree/master/setenv.sh) or [setenv.bat](https://github.com/bhochhi/drools-guide/tree/master/setenv.bat) file inside TOMCAT_HOME/bin 
+ * Copy [setenv.sh](https://github.com/bhochhi/drools-guide/tree/master/setenv.sh) or [setenv.bat](https://github.com/bhochhi/drools-guide/tree/master/setenv.bat) file inside TOMCAT_HOME/bin
+ *   
 
  
 
