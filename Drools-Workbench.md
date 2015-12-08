@@ -12,7 +12,7 @@ And don't forget to checkout this [awesome blog](http://blog.athico.com/2013/06/
    If you are looking for the web application to author, test and deploy the rules, drools-wb is the generic web app ready to be used. Here is the [link](http://www.drools.org/download/download.html) to download drools-wb.
 
 ### How to setup drools-wb?
-   I am going to explain how you can startup drools-wb on Apache Tomcat. Version 6.3 has been tested tomcat 7 and java 7.
+   I am going to explain how you can startup drools-wb on Apache Tomcat. Version 6.3 has been tested on tomcat 7 and java 7.
 - Make sure you have [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html) installed and environment variables setup(JAVA_HOME and path). You just need java jre but I am ok with JDK too. 
 - Download [Apache Tomcat 7](http://tomcat.apache.org/download-70.cgi) if you don't have yet. Please select correct distro and install as service or just host using zip/archived based on your preference. Please check [Apache-Tomcat-guide](http://github.com/bhochhi/Apache-Tomcat-guide/wiki) if you need any help. (Windows users!! Make sure you install tomcat into root directory so that you don't run path length issue when copying drools-wb)
 - From above link click 'Tomcat 7+ WAR' to download the war file. Or click [here](http://download.jboss.org/drools/release/6.3.0.Final/kie-drools-wb-6.3.0.Final-tomcat7.war) to download drools-wb version 6.3.0 final directly.
