@@ -55,9 +55,14 @@ This normally happens when you miss to include the dependencies mentions above a
 
 
 ```javax.persistence.PersistenceException: [PersistenceUnit: org.jbpm.domain] Unable to build EntityManagerFactory```
+
 ```bitronix.tm.resource.ResourceConfigurationException: cannot create JDBC datasource named jdbc/jbpm```
 
 Probably your setting for  resource.ds1.driverProperties.url on resources.properties is not right. Mine looks like this `resource.ds1.driverProperties.url=jdbc:h2:file:c:\tomcat7\tmp`
 
+
+
+
+
 references:
-- [drools-wb docs]: http://docs.jboss.org/drools/release/6.3.0.Final/drools-docs/html/pt05.html
+- [drools-wb docs](http://docs.jboss.org/drools/release/6.3.0.Final/drools-docs/html/pt05.html)
