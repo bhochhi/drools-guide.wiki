@@ -60,7 +60,7 @@ javax.persistence.PersistenceException: [PersistenceUnit: org.jbpm.domain] Unabl
 ```
 
 `bitronix.tm.resource.ResourceConfigurationException: cannot create JDBC datasource named jdbc/jbpm`
-_
+--
 Probably your setting for  resource.ds1.driverProperties.url on resources.properties is not right. Mine looks like this `resource.ds1.driverProperties.url=jdbc:h2:file:c:\tomcat7\tmp`
 
 references:
