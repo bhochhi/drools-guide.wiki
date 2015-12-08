@@ -59,8 +59,8 @@ java.lang.ClassNotFoundException: bitronix.tm.integration.tomcat55.BTMLifecycleL
 javax.persistence.PersistenceException: [PersistenceUnit: org.jbpm.domain] Unable to build EntityManagerFactory
 ```
 
-`bitronix.tm.resource.ResourceConfigurationException: cannot create JDBC datasource named jdbc/jbpm`
---
+### bitronix.tm.resource.ResourceConfigurationException: cannot create JDBC datasource named jdbc/jbpm
+-------
 Probably your setting for  resource.ds1.driverProperties.url on resources.properties is not right. Mine looks like this `resource.ds1.driverProperties.url=jdbc:h2:file:c:\tomcat7\tmp`
 
 references:
