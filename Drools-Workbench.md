@@ -12,17 +12,27 @@ And don't forget to checkout this [awesome blog](http://blog.athico.com/2013/06/
    If you are looking for the web application to author, test and deploy the rules, drools-wb is the generic web app ready to be used. Here is the [link](http://www.drools.org/download/download.html) to download drools-wb.
 
 ### How to setup drools-wb?
-   I am going to explain how you can startup drools-wb on Apache Tomcat. Version 6.3 has been tested on tomcat 7 and java 7.
+   I am going to explain how you can startup drools-wb on Apache Tomcat as windows service. Version 6.3 has been tested on tomcat 7 and java 7.
 - Make sure you have [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html) installed and environment variables setup(JAVA_HOME and path). You just need java jre but I am ok with JDK too. 
-- Download [Apache Tomcat 7](http://tomcat.apache.org/download-70.cgi) if you don't have yet. Please select correct distro and install as service or just host using zip/archived based on your preference. Please check [Apache-Tomcat-guide](http://github.com/bhochhi/Apache-Tomcat-guide/wiki) if you need any help. (Windows users!! Make sure you install tomcat into root directory so that you don't run path length issue when copying drools-wb)
-- From above link click 'Tomcat 7+ WAR' to download the war file. Or click [here](http://download.jboss.org/drools/release/6.3.0.Final/kie-drools-wb-6.3.0.Final-tomcat7.war) to download drools-wb version 6.3.0 final directly.
-- Extract the downloaded war file into a folder name you want be to your context. let's say 'drools-wb'. You can extract the war using "jar -xvf drools-wb.war" command. Or easiest way to extract in windows is, change the extension to .zip and use zip tool to extract to folder "drools-wb".
-- Next, open up the Readme.txt file and follow all those instructions. Or just complete following steps( I recommend clone my [repo](https://github.com/bhochhi/drools-guide)):
- * Copy all jars from [drools-guide](https://github.com/bhochhi/drools-guide/tree/master/btm-dependencies) into your TOMCAT_HOME/lib
- * Copy btm-config.properties from  https://github.com/bhochhi/drools-guide/tree/master//btm-config.properties into your TOMCAT_HOME/conf
- * Copy resources.properties from https://github.com/bhochhi/drools-guide/tree/master//resources.properties into your TOMCAT_HOME/conf
+- Download [Apache Tomcat 7](http://tomcat.apache.org/download-70.cgi) if you don't have yet. Please select correct distro and install as service. Please check [Apache-Tomcat-guide](http://github.com/bhochhi/Apache-Tomcat-guide/wiki) if you need any help. Make sure you have set env for CATALINA_HOME. Mine is `CATALINA_HOME=C:\T7`. 
+- Download [Tomcat 7+ WAR](http://download.jboss.org/drools/release/6.3.0.Final/kie-drools-wb-6.3.0.Final-tomcat7.war) version 6.3.0 final directly and rename the app as drools-wb.war or any name you want to call this webapp.
+- Clone my [repo](https://github.com/bhochhi/drools-guide)) and follow the steps:
+ * Copy all jars from btm-dependencies folder into your CATALINA_HOME/lib
+ * Copy btm-config.properties and resources.properties from repo into your CATALINA_HOME/conf
+ * Open your 
  * Copy [setenv.sh](https://github.com/bhochhi/drools-guide/tree/master/setenv.sh) or [setenv.bat](https://github.com/bhochhi/drools-guide/tree/master/setenv.bat) file inside TOMCAT_HOME/bin
- *   
+ * Go to your TOMCAT_HOME/bin and open tomcat7w.exe and add following java options:
+```
+-Dbtm.root=C:\T7
+-Dbitronix.tm.configuration=C:\T7\conf\btm-config.properties
+-Djbpm.tsr.jndi.lookup=java:comp\env\TransactionSynchronizationRegistry
+-Djava.security.auth.login.config=C:\T7\webapps\drools-wb\WEB-INF\classes\login.config
+-Dorg.jboss.logging.provider=jdk
+-Xms512m
+-Xmx2048m
+-XX:MaxPermSize=512m
+```
+  
 
  
 
