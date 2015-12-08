@@ -22,17 +22,17 @@ And don't forget to checkout this [awesome blog](http://blog.athico.com/2013/06/
  * Open your 
  * Copy [setenv.sh](https://github.com/bhochhi/drools-guide/tree/master/setenv.sh) or [setenv.bat](https://github.com/bhochhi/drools-guide/tree/master/setenv.bat) file inside TOMCAT_HOME/bin
  * Go to your TOMCAT_HOME/bin and open tomcat7w.exe and add following java options:
-```
--Dbtm.root=C:\T7
--Dbitronix.tm.configuration=C:\T7\conf\btm-config.properties
--Djbpm.tsr.jndi.lookup=java:comp\env\TransactionSynchronizationRegistry
--Djava.security.auth.login.config=C:\T7\webapps\drools-wb\WEB-INF\classes\login.config
--Dorg.jboss.logging.provider=jdk
--Xms512m
--Xmx2048m
--XX:MaxPermSize=512m
-```
-  
+  ```
+      -Dbtm.root=C:\T7
+      -Dbitronix.tm.configuration=C:\T7\conf\btm-config.properties
+      -Djbpm.tsr.jndi.lookup=java:comp\env\TransactionSynchronizationRegistry
+      -Djava.security.auth.login.config=C:\T7\webapps\drools-wb\WEB-INF\classes\login.config
+      -Dorg.jboss.logging.provider=jdk
+      -Xms512m
+      -Xmx2048m
+      -XX:MaxPermSize=512m
+     ```
+  * 
 
  
 
@@ -58,5 +58,10 @@ java.lang.ClassNotFoundException: bitronix.tm.integration.tomcat55.BTMLifecycleL
 ```
 javax.persistence.PersistenceException: [PersistenceUnit: org.jbpm.domain] Unable to build EntityManagerFactory
 ```
+
+`bitronix.tm.resource.ResourceConfigurationException: cannot create JDBC datasource named jdbc/jbpm`
+_
+Probably your setting for  resource.ds1.driverProperties.url on resources.properties is not right. Mine looks like this `resource.ds1.driverProperties.url=jdbc:h2:file:c:\tomcat7\tmp`
+
 references:
 - [drools-wb docs]: http://docs.jboss.org/drools/release/6.3.0.Final/drools-docs/html/pt05.html
