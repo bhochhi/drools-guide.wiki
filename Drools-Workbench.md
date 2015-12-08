@@ -12,7 +12,7 @@ And don't forget to checkout this [awesome blog](http://blog.athico.com/2013/06/
    If you are looking for the web application to author, test and deploy the rules, drools-wb is the generic web app ready to be used. Here is the [link](http://www.drools.org/download/download.html) to download drools-wb.
 
 ### How to setup drools-wb?
-   I am going to explain how you can startup drools-wb on Apache Tomcat as windows service. Version 6.3 has been tested on tomcat 7 and java 7. I am just going to use default db, [h2 database](http://www.h2database.com/) to make the setup clean.
+   I am going to explain how you can startup drools-wb on Apache Tomcat as windows service. Version 6.3 has been tested on tomcat 7 and java 7. I am just going to use default db, [h2 database](http://www.h2database.com/) to make the setup clean. It is also configure to use realm backed by tomcat-users.xml
 - Make sure you have [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html) installed and environment variables setup(JAVA_HOME and path). You just need java jre but I am ok with JDK too. 
 - Download [Apache Tomcat 7](http://tomcat.apache.org/download-70.cgi) if you don't have yet. Please select correct distro and install as service. Please check [Apache-Tomcat-guide](http://github.com/bhochhi/Apache-Tomcat-guide/wiki) if you need any help. Make sure you have set env for CATALINA_HOME. Mine is `CATALINA_HOME=C:\T7`. 
 - Download [Tomcat 7+ WAR](http://download.jboss.org/drools/release/6.3.0.Final/kie-drools-wb-6.3.0.Final-tomcat7.war) version 6.3.0 final directly and rename the app as drools-wb.war or any name you want to call this webapp.
