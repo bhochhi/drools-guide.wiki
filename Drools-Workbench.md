@@ -50,10 +50,10 @@ And don't forget to checkout this [awesome blog](http://blog.athico.com/2013/06/
 Troubleshooting
 --
 **If you encounter following exceptions:**
-```java
+```
 java.lang.ClassNotFoundException: bitronix.tm.integration.tomcat55.BTMLifecycleListener
 ```
-==> This normally happens when you miss to include the dependencies mentions above at how to setup drools.
+This normally happens when you miss to include the dependencies mentions above at how to setup drools.
 
 
 `javax.persistence.PersistenceException: [PersistenceUnit: org.jbpm.domain] Unable to build EntityManagerFactory`
