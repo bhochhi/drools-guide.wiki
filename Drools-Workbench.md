@@ -38,18 +38,6 @@ And don't forget to checkout this [awesome blog](http://blog.athico.com/2013/06/
 - Now start the tomcat service. `http://localhost:8080/drools-wb` should bring the login screen and you should be able to use the tomcat user.
 
  
-
-
-
-4. Where are resources if help needed?
-
-5. What is an architecture of Drools Workbench?
-
-6. why use Drools workbench?
-
-
-
-
 Troubleshooting
 --
 **If you encounter following exceptions:**
