@@ -12,16 +12,14 @@ And don't forget to checkout this [awesome blog](http://blog.athico.com/2013/06/
    If you are looking for the web application to author, test and deploy the rules, drools-wb is the generic web app ready to be used. Here is the [link](http://www.drools.org/download/download.html) to download drools-wb.
 
 ### How to setup drools-wb?
-   I am going to explain how you can startup drools-wb on Apache Tomcat as windows service. Version 6.3 has been tested on tomcat 7 and java 7.
+   I am going to explain how you can startup drools-wb on Apache Tomcat as windows service. Version 6.3 has been tested on tomcat 7 and java 7. I am just going to use default db, [h2 database](http://www.h2database.com/) to make the setup clean.
 - Make sure you have [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html) installed and environment variables setup(JAVA_HOME and path). You just need java jre but I am ok with JDK too. 
 - Download [Apache Tomcat 7](http://tomcat.apache.org/download-70.cgi) if you don't have yet. Please select correct distro and install as service. Please check [Apache-Tomcat-guide](http://github.com/bhochhi/Apache-Tomcat-guide/wiki) if you need any help. Make sure you have set env for CATALINA_HOME. Mine is `CATALINA_HOME=C:\T7`. 
 - Download [Tomcat 7+ WAR](http://download.jboss.org/drools/release/6.3.0.Final/kie-drools-wb-6.3.0.Final-tomcat7.war) version 6.3.0 final directly and rename the app as drools-wb.war or any name you want to call this webapp.
 - Clone my [repo](https://github.com/bhochhi/drools-guide)) and follow the steps:
  * Copy all jars from btm-dependencies folder into your CATALINA_HOME/lib
- * Copy btm-config.properties and resources.properties from repo into your CATALINA_HOME/conf
- * Open your 
- * Copy [setenv.sh](https://github.com/bhochhi/drools-guide/tree/master/setenv.sh) or [setenv.bat](https://github.com/bhochhi/drools-guide/tree/master/setenv.bat) file inside TOMCAT_HOME/bin
- * Go to your TOMCAT_HOME/bin and open tomcat7w.exe and add following java options:
+ * Copy btm-config.properties and resources.properties from repo into your CATALINA_HOME/conf. Make sure resource.properties has correct value set for resource.ds1.driverProperties.url key. Mine is ` resource.ds1.driverProperties.url=jdbc:h2:file:C:/T7/jbpm` 
+ * Go to your CATALINA_HOME/bin and open tomcat7w.exe and add following java options:
   ```
       -Dbtm.root=C:\T7
       -Dbitronix.tm.configuration=C:\T7\conf\btm-config.properties
