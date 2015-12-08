@@ -32,7 +32,7 @@ And don't forget to checkout this [awesome blog](http://blog.athico.com/2013/06/
      ```
   * Add valve configuration into CATALINA_HOME/conf/server.xml inside Host element as last valve definition:
 
-      <Valve className="org.kie.integration.tomcat.JACCValve" />
+      `<Valve className="org.kie.integration.tomcat.JACCValve" />`
   * Finally, make sure CATALINA_HOME/conf/tomcat-users.xml to include roles and users, make sure there will be 'analyst' or 'admin' roles defined as it's required to be authorized to use drools-wb
 
 - Now start the tomcat service. `http://localhost:8080/drools-wb` should bring the login screen and you should be able to use the tomcat user.
