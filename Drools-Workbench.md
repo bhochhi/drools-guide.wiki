@@ -16,7 +16,8 @@ And don't forget to checkout this [awesome blog](http://blog.athico.com/2013/06/
 - Make sure you have [Java](http://www.oracle.com/technetwork/java/javase/downloads/index.html) installed and environment variables setup(JAVA_HOME and path). You just need java jre but I am ok with JDK too. 
 - Download [Apache Tomcat 7](http://tomcat.apache.org/download-70.cgi) if you don't have yet. Please select correct distro and install as service. Please check [Apache-Tomcat-guide](http://github.com/bhochhi/Apache-Tomcat-guide/wiki) if you need any help. Make sure you have set env for CATALINA_HOME. Mine is `CATALINA_HOME=C:\T7`. 
 - Download [Tomcat 7+ WAR](http://download.jboss.org/drools/release/6.3.0.Final/kie-drools-wb-6.3.0.Final-tomcat7.war) version 6.3.0 final directly. 
-- Extract the downloaded .war file to *drools-wb*(this will be my app name or context.) folder. You can extract war file using zip tools. Easiest was would be change the extension from .war to .zip, then unzip to the folder.
+- Extract the downloaded .war file to *drools-wb*(this will be my app name or context.) folder. You can extract war file using zip tools. Easiest way would be change the extension from .war to .zip, then unzip to the folder.
+- Next, move drools-wb folder into `CATALINA_HOME/webapps` folder.
 - Clone my [repo](https://github.com/bhochhi/drools-guide) and follow the steps:
  * Copy all jars from btm-dependencies folder into your CATALINA_HOME/lib
  * Copy btm-config.properties and resources.properties from repo into your CATALINA_HOME/conf. Make sure resource.properties has correct value set for resource.ds1.driverProperties.url key. Mine is ` resource.ds1.driverProperties.url=jdbc:h2:file:C:/T7/jbpm`
