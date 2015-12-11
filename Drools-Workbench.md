@@ -38,6 +38,15 @@ And don't forget to checkout this [awesome blog](http://blog.athico.com/2013/06/
 
 - Now start the tomcat service. `http://localhost:8080/drools-wb` should bring the login screen and you should be able to use the tomcat user.
 
+
+What happens when drools-wb initialize for the first time ?
+--
+
+
+How drools-wb overview looks like?
+-
+
+
  
 Troubleshooting
 --
