@@ -6,13 +6,14 @@ Once your LDAP is setup on Tomcat server, You can verify by login into drools-wb
 
 ```xml
 <security-role>
-    <description>***camscore* is the group name exactly how it is defined in my LDAP directory, and I will be giving an admin privilege for this group.
+    <description>camscore is the group name exactly how it is defined in my LDAP directory, and I will be giving an admin privilege for this group.
     </description>
     <role-name>camscore</role-name>
   </security-role>
 ```
+2. Find all `<security-constraint>` in this web.xml file, and add these roles like ` <role-name>camscore</role-name>` where applicable to give a authority for these resources. For instance, there is a `<security-constraint>` with download  resource `<web-resource-name>download</web-resource-name>`. I added `<role-name>camscore</role-name>` under `<auth-constraint>` to give access to download resource. You can check my web.xml file [here](https://github.com/bhochhi/drools-guide/web.xml) 
 
-2. Find all `<security-constraint>` in this web.xml file, and add these roles like ` <role-name>camscore</role-name>` where applicable to give a authority for these resources. For instance, there is a `<security-constraint>` with download  resource `<web-resource-name>download</web-resource-name>`. I added `<role-name>camscore</role-name>` under `<auth-constraint>` to give access to download resource.
+3. Open `CATALINA_HOME/webapps/drools-wb/WEB-INF/classes/workbench-policy.properties` file and to the end where you can grant various roles per feature basis. For instance, I have camscore group where I granted all features but just assets_management for bizuser. you can check my workbench-policy.properties file [here](https://github.com/bhochhi/drools-guide/workbench-policy.properties)
 
 
 
