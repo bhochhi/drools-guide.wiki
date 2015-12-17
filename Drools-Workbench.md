@@ -68,7 +68,7 @@ bitronix.tm.resource.ResourceConfigurationException: cannot create JDBC datasour
 
 Probably your setting for  resource.ds1.driverProperties.url on resources.properties is not right. Mine looks like this `resource.ds1.driverProperties.url=jdbc:h2:file:c:\tomcat7\tmp`
 
-
+###Why Adminstration drop down shows "Activity not found" message in a dialog box?
 
 
 
