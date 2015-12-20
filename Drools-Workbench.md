@@ -68,6 +68,21 @@ bitronix.tm.resource.ResourceConfigurationException: cannot create JDBC datasour
 
 Probably your setting for  resource.ds1.driverProperties.url on resources.properties is not right. Mine looks like this `resource.ds1.driverProperties.url=jdbc:h2:file:c:\tomcat7\tmp`
 
+
+```
+INFO: RESTEASY000305: Adding scanned resource: org.kie.server.controller.rest.RestKieServerControllerAdminImpl
+Dec 17, 2015 2:52:58 PM org.apache.catalina.core.StandardContext startInternal
+SEVERE: One or more listeners failed to start. Full details will be found in the appropriate container log file
+Dec 17, 2015 2:52:58 PM org.apache.catalina.core.StandardContext startInternal
+SEVERE: Context [/drools-wb] startup failed due to previous errors
+Dec 17, 2015 2:52:58 PM org.jboss.errai.cdi.server.events.ShutdownEventObserver notify
+INFO: Shutting down CDI-to-ErraiBus event bridge
+Dec 17, 2015 2:52:58 PM org.apache.catalina.loader.WebappClassLoaderBase clearReferencesThreads
+SEVERE: The web application [/drools-wb] appears to have started a thread named [Thread-7] but has failed to stop it. This is very likely to create a memory leak.
+Dec 17, 2015 2:52:58 PM org.apache.catalina.loader.WebappClassLoaderBase checkThreadLocalMapForLeaks
+```
+You need to delete all cache and .index/.niogit/.security folder. I find these errors when I have some manual changes on folder, especially .niogit folder. Actually, you are not supposed to touch these folders. I was just experimenting in terms of migration.
+
 ###Why Adminstration drop down shows "Activity not found" message in a dialog box?
 
 
